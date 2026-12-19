@@ -1,10 +1,10 @@
 {
   "bizinfo": {
-    "collectedAt": "2026-12-17T04:04:29.567187+00:00",
+    "collectedAt": "2026-12-19T03:21:31.024733+00:00",
     "itemCount": 300
   },
   "nipa": {
-    "collectedAt": "2026-12-18T03:27:03.998089+00:00",
+    "collectedAt": "2026-12-19T03:21:31.024733+00:00",
     "itemCount": 200
   },
   "kocca": {
@@ -12,7 +12,7 @@
     "itemCount": 2
   },
   "smtech": {
-    "collectedAt": "2026-12-18T03:27:03.998089+00:00",
+    "collectedAt": "2026-12-19T03:21:31.024733+00:00",
     "itemCount": 72
   }
 }

@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-19T03:21:31.024733+00:00",
+  "totalCollected": 574,
+  "succeededSources": [
+    "bizinfo",
+    "nipa",
+    "smtech"
+  ],
+  "failedSources": [
+    "kocca"
+  ],
+  "errors": {
+    "kocca": {
+      "message": "page 1: Failed to perform, curl: (28) Operation timed out after 45001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (after 2 retries)",
+      "retriesAttempted": 2,
+      "fallbackApplied": true,
+      "fallbackItemCount": 2,
+      "fallbackOriginalCollectedAt": "2026-12-18T03:27:03.998089+00:00",
+      "latestGoodCacheAvailable": true
+    }
+  }
+}
