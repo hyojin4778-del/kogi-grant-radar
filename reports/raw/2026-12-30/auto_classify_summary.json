@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-30T13:25:36.629361+09:00",
+  "added": 27,
+  "refreshed": 657,
+  "skippedHumanVerified": 2,
+  "total": 6132,
+  "counts": {
+    "A": 33,
+    "B": 1613,
+    "C": 4461,
+    "제외": 25
+  }
+}
