@@ -1,18 +1,18 @@
 {
   "bizinfo": {
-    "collectedAt": "2026-12-31T04:34:20.971557+00:00",
+    "collectedAt": "2027-01-01T04:50:06.419749+00:00",
     "itemCount": 300
   },
   "nipa": {
-    "collectedAt": "2026-12-31T04:34:20.971557+00:00",
+    "collectedAt": "2027-01-01T04:50:06.419749+00:00",
     "itemCount": 200
   },
   "kocca": {
-    "collectedAt": "2026-12-31T04:34:20.971557+00:00",
+    "collectedAt": "2027-01-01T04:50:06.419749+00:00",
     "itemCount": 5
   },
   "smtech": {
-    "collectedAt": "2026-12-31T04:34:20.971557+00:00",
-    "itemCount": 108
+    "collectedAt": "2027-01-01T04:50:06.419749+00:00",
+    "itemCount": 107
   }
 }
